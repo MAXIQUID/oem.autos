@@ -6,6 +6,7 @@ import { FinderBar } from "@/components/finder-bar";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { SiteNav } from "@/components/site-nav";
+import { ThemeToggle } from "@/components/theme-toggle";
 
 export function PageShell({ children }: { children: ReactNode }) {
   return (
@@ -20,7 +21,10 @@ export function PageShell({ children }: { children: ReactNode }) {
         <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-3 lg:min-h-chrome lg:flex-row lg:items-center lg:gap-6 lg:py-2">
           <div className="flex items-center justify-between gap-3">
             <SiteHeader />
-            <AccountSlot />
+            <div className="flex items-center gap-1">
+              <ThemeToggle />
+              <AccountSlot />
+            </div>
           </div>
           <div className="min-w-0 flex-1">
             <FinderBar />
